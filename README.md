@@ -1,16 +1,83 @@
-## Hi there 👋
+# 👋 Hi, I'm Xaliddin Kazımzadə
 
-<!--
-**RReynGG/RReynGG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer | 🔐 Cybersecurity Enthusiast
+🎓 Student at Azerbaijan State Oil and Industry University (ASOIU)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+* 🎓 I study **Information Technology** at ASOIU
+* 🔐 I’m passionate about **Cybersecurity & Web Security**
+* 🛠️ I build **web applications and test them for vulnerabilities**
+* 🚀 Currently learning **Red Teaming & Penetration Testing**
+* 🎯 My goal is to become a **professional cybersecurity specialist**
+
+---
+
+## 🛠️ Technologies & Tools
+
+### 💻 Programming Languages
+
+* 🟦 C++
+* 🟨 JavaScript
+* 🟪 PHP
+* 🗄️ SQL
+
+### 🌐 Web Development
+
+* 🌐 HTML
+* 🎨 CSS
+* ⚡ JavaScript
+
+### 🧰 Tools & Technologies
+
+* 🐧 Linux
+* 🔧 Git & GitHub
+* 🖥️ XAMPP
+* 🗄️ MySQL
+* 🐘 PostgreSQL
+
+### 🔐 Security & Networking
+
+* 🐉 Kali Linux
+* 📡 Wireshark
+* 💣 SQLMap
+
+---
+
+## 📂 Projects
+
+🚧 Coming Soon...
+
+---
+
+## 🏆 Achievements
+
+🚧 Coming Soon...
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)
+
+---
+
+## 📫 Contact Me
+
+* 📧 Email: [your@email.com](mailto:your@email.com)
+* 💼 LinkedIn: https://linkedin.com/in/your-profile
+* 🌐 Portfolio: (optional)
+
+---
+
+## ⚡ Fun Fact
+
+I like finding vulnerabilities in my own projects and fixing them 😄
